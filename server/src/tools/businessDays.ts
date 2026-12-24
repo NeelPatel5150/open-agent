@@ -140,7 +140,7 @@ export default tool(
   {
     name: 'business_days',
     description:
-      'Calculates weekday business days (Monday-Friday, excluding public holidays) between two calendar dates or adds/subtracts business days from a start date. Use it for deadlines, SLAs, notice periods, and working-day counts.',
+      'Calculates weekday business days (Monday-Friday only; public holidays are not considered) between two calendar dates or adds/subtracts business days from a start date. Use it for deadlines, SLAs, notice periods, and working-day counts.',
     schema: z.object({
       mode: z
         .enum(['add', 'between'])
